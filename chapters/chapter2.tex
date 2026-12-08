@@ -322,12 +322,10 @@ A associação de uma BESS a uma instalação fotovoltaica permite gerir a difer
 
 Quando a bateria está associada a um sistema fotovoltaico, a topologia de ligação pode influenciar a eficiência e o custo. \textcite{ Hesse2017} descreve três soluções habituais e, sistemas residenciais: 
 
--Acoplamento em CA: a bateria liga-se, através de um conversor CC/CC, ao seu próprio inversor/retificador, e o inversor fotovoltaico mantém-se independente. É mais fácil de instalar num sistema fotovoltaico já existente. 
+-No acoplamento em CA, o sistema fotovoltaico mantém o seu inversor e a bateria é ligada à instalação através de um conversor bidirecional próprio. Esta configuração é particularmente flexível quando se pretende adicionar armazenamento a uma instalação fotovoltaica existente, porque permite manter grande parte da infraestrutura instalada. Em contrapartida, a energia pode atravessar etapas adicionais de conversão entre CC e CA, o que deve ser considerado na avaliação das perdas.
+-No acoplamento em CC, a bateria e o gerador fotovoltaico partilham um barramento de corrente contínua e recorrem, em geral, a um inversor híbrido ou a uma arquitetura de conversão comum. Esta solução pode reduzir o número de conversões em determinadas trajetórias de energia e ser competitiva em instalações novas. Contudo, exige compatibilidade entre o inversor, o sistema de gestão da bateria e o gerador fotovoltaico, podendo introduzir limitações associadas à potência do conversor e ao controlo dos fluxos energéticos.
+A opção entre CA e CC não deve ser feita apenas com base na eficiência nominal dos conversores. É necessário avaliar a infraestrutura fotovoltaica existente, a potência máxima de carga e descarga, a possibilidade de expansão, os limites de injeção na rede, os custos de instalação e manutenção e a compatibilidade das interfaces de comunicação. Em instalações já equipadas com produção fotovoltaica, o acoplamento em CA pode simplificar a integração. Numa instalação nova, o acoplamento em CC pode ser avaliado como alternativa, desde que a arquitetura global satisfaça os requisitos operacionais. (59)(3)
 
--Acoplamento em barramento CC: o conversor da bateria liga-se ao barramento CC entre o rastreamento do ponto de máxima potência (MPPT, \textit{Maximum Power Point Tracking}) e o inversor da rede. 
-
--Acoplamento pelo MPPT (acoplamento ao gerador): a bateria liga-se através do conversor MPPT. Exige comunicação rápida e precisa entre a bateria e a ligação à rede.
-As duas soluções CC, normalmente, não se adaptam a sistemas exigentes, mas podem ser mais económicas em instalações novas, por precisarem apenas de um conversor CC/CA \cite{ Hesse2017}.
 
 \subsection{Aplicações e estratégias de gestão energética}
 \label{sec:Ch2.2.2}
