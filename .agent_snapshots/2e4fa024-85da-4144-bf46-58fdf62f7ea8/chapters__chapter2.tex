@@ -7,16 +7,19 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-\section{Papel das BESS}
+\section{Sistemas de Armazenamento de Energia em Baterias}
 \label{sec:Ch2.1}
 
-A crescente integração de fontes renováveis na rede elétrica aumenta a necessidade de flexibilidade do sistema energético. Os sistemas de armazenamento de energia em baterias (BESS, \textit{Battery Energy Storage System}) assumem um elemento fundamental na transição energética, pois permitem desfasar no tempo a produção e consumo, estabilizar a rede elétrica e aumentar o aproveitamento da energia proveniente de energias renováveis \cite{enel_bess} \cite{ Shamarova2022}. \textcite{ Hesse2017}caracterizam este sistema como vantajoso no que toca à velocidade de resposta, eficiência, baixos valores de autodescarga e à estabilidade permitida através da construção modular \cite{ Hesse2017}.
+A crescente integração de fontes renováveis na rede elétrica aumenta a necessidade de flexibilidade do sistema energético. Os sistemas de armazenamento de energia em baterias (BESS, \textit{Battery Energy Storage System}) assumem um elemento fundamental na transição energética, pois permitem desfasar no tempo a produção e consumo, estabilizar a rede elétrica e aumentar o aproveitamento da energia proveniente de energias renováveis \cite{enel_bess} \cite{ Shamarova2022}. \textcite{ Hesse2017}caracterizam este sistema como vantajoso no que toca à velocidade de resposta, eficiência, baixos valores de autodescarga e à estabilidade permitida através da construção modular \cite{ Hesse2017}{Nazaralizadeh2024}.
 
-A evolução deste tipo de equipamentos tem reduzido os custos, que se tornam cada vez mais competitivos, e representa uma solução atrativa para diminuir o consumo e custo da energia proveniente da rede e tem contribuído para a diminuição ativa da descarbonização \cite{enel_bess} \cite{ Shamarova2022}. Apesar das vantagens da BESS, a literatura clarifica que estes sistemas raramente alcançam retornos económicos positivos sem incentivos financeiros, acumulação de receitas, estruturas tarifas favoráveis e sistemas complementares, como sistemas fotovoltaicos \cite{ Dratsas2022}.
+Uma BESS inclui diversos componentes como as baterias, eletrónica de potência, sistemas de proteção, controlo, gestão térmica e, em alguns casos, equipamentos de supervisão. O desempenho de uma BESS está diretamente relacionado com a interação destes elementos e a estratégia energética implementada. Posto isto, e de forma a selecionar a solução mais adequada para uma instalação é necessário ter em consideração a tecnologia da bateria, a potência e energia necessárias para o caso, o perfil de utilização e os custos associados ao longo da vida útil\cite{ Hesse2017}. 
+
+A literatura identifica vantagens técnicas das BESS, nomeadamente a rapidez de resposta, a construção modular, permitir reduzido custos energéticos e redução da descarbonização \cite{enel_bess}\cite{ Shamarova2022}. Por outro lado, a literatura clarifica que a rentabilidade deste tipo de sistemas está diretamente relacionada com a utilização efetiva da capacidade instalada, diferença entre preços de compra e venda energética, perdas de conversão, entre outros. Por este motivo, torna-se fundamental um estudo técnico-económico para cada instalação com base em dados reais de consumo e produção energética \cite{ Hesse2017}\cite{ Dratsas2022}\cite{ Azuatalam2019}. 
+
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Tecnologias de armazenamento }
+\subsection{Tecnologias de armazenamento e aplicações estacionárias}
 \label{sec:Ch2.1.1}
 
 As tecnologias de armazenamento de energia são, normalmente, classificadas de acordo com a forma como a energia é armazenada: mecânica, eletroquímica, eletromagnética, química e térmica \cite{ Balwani2021} \cite{Mahlia2014}.  A escolha da tecnologia para cada caso deve basear-se em critérios como as densidades de energia e de potência, a duração da descarga, a eficiência de ciclo completo, a vida útil, o tempo de resposta, o custo, o grau de maturidade e as restrições de localização \cite{Mahlia2014} \cite{Luo2015}. A Tabela~\ref{tab:comparacao_tecnologias_armazenamento} organiza, por tecnologia, os diferentes métodos de armazenamento de energia.
@@ -115,10 +118,9 @@ Para o armazenamento eletroquímico, como as BESS, apresentam uma elevada densid
 
 Considerando a escala e os objetivos deste projeto, nomeadamente o armazenamento do excedente fotovoltaico para utilização num período mais vantajoso, e consequentemente a diminuição de importações da rede, a literatura sustenta a escolha da BESS. As PHS e o CAES não são adequadas pelas restrições de escala e de localização. Os volantes de inércia e os supercondenadores não proporcionam a duração de descarga necessária. O armazenamento térmico e o hidrogénio acrescentam complexidade e reduzem a eficiência da aplicação. Estes argumentos baseados na literatura. As BESS, combinam facilidade de instalação em paralelo com sistemas fotovoltaicos, flexibilidade, tempos de resposta e escalabilidade. 
 
-\subsubsection{Químicas de iões de lítio}
-\label{sec:Ch2.1.1.1}
 
-Dentro das BESS eletroquímicas, a escolha da química da célula também condiciona o desempenho e o envelhecimento. \textcite{ Hesse2017} apresentam quatro químicas diferentes que são utilizadas frequentemente em aplicações, óxido níquel-manganês-cobalto (NMC, \textit{Nickel-Manganese-Cobalt}) óxido de níquel cobalto alumínio, (NCA, \textit{Nickel-Cobalt-Aluminum-Oxide}) fosfato de lítio ferro (LFP, \textit{Lithium-Iron-Phosphate}), e uma alternativa com ânodo de titânio de lítio (LTO, \textit{Lithium- Titanate-Oxide}). Para sistemas estacionários, a densidade energética e a potência de pico são menos importantes do que aplicações automóveis. São mais importantes a energia contida, a segurança e a degradação \cite{ Hesse2017}. A tabela 2, apresenta as características principais das químicas de iões de lítio. 
+Relativamente ao armazenamento eletroquímico, as BESS apresentam características relevantes, como a construção modular que permite ajustar-se à carga da instalação, a rapidez de resposta e a facilidade de integração com sistemas fotovoltaicos. As BESS apresentam uma tecnologia que permite armazenar excedentes fotovoltaicos durante os períodos de maior produção e disponibilizar essa energia quando a produção solar é insuficiente ou quando o custo de consumo da rede é superior.
+\textcite{ Hesse2017} apresentam quatro químicas diferentes que são utilizadas frequentemente em aplicações, óxido níquel-manganês-cobalto (NMC, \textit{Nickel-Manganese-Cobalt}) óxido de níquel cobalto alumínio, (NCA, \textit{Nickel-Cobalt-Aluminum-Oxide}) fosfato de lítio ferro (LFP, \textit{Lithium-Iron-Phosphate}), e uma alternativa com ânodo de titânio de lítio (LTO, \textit{Lithium- Titanate-Oxide}). Para sistemas estacionários, a densidade energética e a potência de pico são menos importantes do que aplicações automóveis. São mais importantes a energia contida, a segurança e a degradação \cite{ Hesse2017}. A tabela 2, apresenta as características principais das químicas de iões de lítio. 
 
 
 
@@ -153,21 +155,26 @@ Vida em ciclos e capacidade de potência elevada, maior segurança e menor risco
 \label{tab:quimicas_baterias}
 \end{table}
 
-A partir dos dados apresentados no artigo \cite{ Hesse2017} baseado em projetos reais, mais de 75\% dos projetos com PV-BESS usam tecnologias NMC, NCA ou LFP. Apesar disto, os valores e opiniões quanto à tecnologia que deve ser escolhida diferem bastante devido à grande variedade de químicas e os procedimentos de medição escolhidos \cite{ Hesse2017}.  
+A química LFP caracteriza-se pela sua boa estabilidade térmica e química e, geralmente, por uma elevada vida em ciclos. Contudo, apresenta uma densidade energética inferior à de algumas químicas NMC e NCA. As baterias NMC apresentam uma elevada densidade energética e um compromisso entre energia, potência e desempenho. No entanto, a composição influencia o custo, a densidade energética e a estabilidade da bateria. Por sua vez, as baterias NCA apresentam uma densidade energética elevada, sendo particularmente relevantes em aplicações nas quais o volume e a massa constituem restrições. Por último, as baterias LTO apresentam uma boa capacidade de potência e uma elevada vida em ciclos, podendo revelar um desempenho favorável em condições de carga exigentes. Em contrapartida, apresentam menor tensão e densidade energética e, frequentemente, um custo por quilowatt-hora superior. Apesar das diferentes tecnologias não é provado que uma das tecnologias é universalmente superior \cite{Hesse2017}. 
+
+A evolução do mercado reforça esta conclusão para o armazenamento estacionário. Segundo o inquérito de 2025 da BloombergNEF, o preço médio dos packs de LFP foi de 81 USD/kWh, contra 128 USD/kWh para os de NMC, e o armazenamento estacionário foi o segmento mais barato, com 70 USD/kWh \cite{Bloomberg}. 
+
+A seleção da tecnologia de armazenamento para aplicações estacionárias deve considerar não apenas a capacidade energética e a potência disponibilizada, mas também a frequência de utilização, a profundidade de descarga, a segurança e os custos associados ao longo da vida útil. Neste contexto, características como a estabilidade térmica, a durabilidade em ciclos e a capacidade de manter o desempenho ao longo do tempo assumem particular importância {Hesse2017}. 
+  
 
 
-\subsection{BESS e princípios de funcionamento}
-\label{sec:Ch2.1.3}
+\subsection{Constituição e princípios de funcionamento das BESS}
+\label{sec:Ch2.1.2}
 
 Os sistemas de armazenamento de energia em baterias são instalações nas quais as baterias, geralmente agregadas, armazenam a eletricidade proveniente da instalação \cite{enel_bess}. Funcionam através de uma hierarquia em camadas de armazenamento eletroquímico, eletrónica de potência e hardware de controlo em níveis. \textcite{ Hesse2017} agrupa os componentes em três blocos que são os componentes das baterias, componentes de ligação à rede e componentes de operação do sistema.
 
-O bloco de armazenamento começa nas células. Estas são ligadas em paralelo, para aumentar a capacidade, e em série, para somar tensões. Nos BESS estacionários, grupos de uma ou várias células em paralelo ligam-se em série até uma tensão de módulo habitualmente não superior a 60 V, e vários módulos são depois associados em série-paralelo, em racks, para atingir a capacidade e a tensão exigidas pela eletrónica de potência \cite{ KWABENAAKYEREMEH2026}\cite{ Khalid2021}\cite{ Hesse2017}. O correto funcionamento do BESS exige todos os componentes seguintes em operação \cite{Tycorun2025}:
+O bloco de armazenamento começa nas células. Estas são ligadas em paralelo, para aumentar a capacidade, e em série, para somar tensões. Nos BESS estacionários, grupos de uma ou várias células em paralelo ligam-se em série até uma tensão de módulo habitualmente não superior a 60 V, e vários módulos são depois associados em série-paralelo, em racks, para atingir a capacidade e a tensão exigidas pela eletrónica de potência \cite{ KWABENAAKYEREMEH2026}\cite{ Khalid2021}\cite{ Hesse2017}. O correto funcionamento do BESS exige todos os componentes seguintes em operação \cite{Tycorun2025}.
 
 -O conjunto de baterias que, são montadas em módulos e racks, em série e em paralelo, como descrito anteriormente.
 
-- O Sistema de Gestão de Bateria (BMS, \textit{Battery Managment System}) recolhe continuamente dados de telemetria relativos à proteção das células e racks de diferenças de tensão, corrente e temperatura. O BMS também é responsável pelo balanceamento de células e proteger a bateria contra sobrecarga, descargas excessivas, sobrecorrentes, sobretemperatura, ou seja, todo o tipo de monitorização a nível da bateria. Esta monitorização contínua garante o equilíbrio das células e calcula o estado da carga (SoC, \textit{State of Charge}) e o estado de saúde (SoH, \textit{State of Health}) \cite{ KWABENAAKYEREMEH2026}\cite{ Khalid2021}\cite{ MARCOSTECCA2020}. Este sistema também é responsável pelo gerenciamento da carga e descarga da bateria \cite{Tycorun2025}.  A investigação em BMS é sobretudo dirigida ao setor automóvel, embora muitos conceitos sejam transferíveis \cite{ Hesse2017}. 
+- O Sistema de Gestão de Bateria (BMS, \textit{Battery Managment System}) recolhe continuamente dados de telemetria relativos à proteção das células e \textit{racks} de diferenças de tensão, corrente e temperatura. O BMS também é responsável pelo balanceamento de células e proteger a bateria contra sobrecarga, descargas excessivas, sobrecorrentes, sobretemperatura, ou seja, todo o tipo de monitorização a nível da bateria. Esta monitorização contínua garante o equilíbrio das células e calcula o estado da carga (SoC, \textit{State of Charge}) e o estado de saúde (SoH, \textit{State of Health}) \cite{ KWABENAAKYEREMEH2026}\cite{ Khalid2021}\cite{ MARCOSTECCA2020}. Este sistema também é responsável pelo gerenciamento da carga e descarga da bateria \cite{Tycorun2025}.  A investigação em BMS é sobretudo dirigida ao setor automóvel, embora muitos conceitos sejam transferíveis \cite{ Hesse2017}. 
 
--O sistema de Gerenciamento Térmico (TMS, \textit{Thermal Management System}) mantém a temperatura na gama de funcionamento. Trata-se de um sistema distinto do BMS. 
+-O sistema de Gerenciamento Térmico (TMS, \textit{Thermal Management System}) mantém a temperatura na gama de funcionamento. A gestão térmica do sistema Thermal Management System (S-TMS, \textit{System Thermal Management System}) controla as condições do compartimento e atua como uma barreira entre o ambiente e sistema. O S-TMS funciona durante todo o ano e, se se encontrar mal ajustado, pode afetar bastante o consumo energético do sistema. A gestão térmica assume, assim, uma função fundamental não apenas na manutenção das condições de funcionamento, mas também na prevenção do envelhecimento prematuro das células. A manutenção de temperaturas adequadas e, sobretudo, a redução das diferenças de temperatura entre células contribuem para uma degradação mais uniforme do sistema e para a preservação da capacidade de armazenamento ao longo da vida útil \cite{Shamarova2022}\cite{Collath2022}. 
 
 -O sistema de conversão de potência (PCS, \textit{Power Conversion System}) é um conversor bidirecional que, na carga, converte a corrente alternada (CA) da instalação, venha da rede ou de fontes renováveis, em corrente continua (CC) para armazenamento eletroquímico e, na descarga, funciona no sentido inverso, fornecendo energia CA \cite{ KWABENAAKYEREMEH2026}\cite{ Khalid2021}\cite{Tycorun2025}. As perdas do PCS entram na eficiência do sistema medido em CA. 
 
@@ -175,92 +182,76 @@ O bloco de armazenamento começa nas células. Estas são ligadas em paralelo, p
 
 -O Sistema de Gestão de Energia (EMS, \textit{Energy Management System}) é responsável pelo controlo do fluxo de potência a nível da instalação elétrica. Através de ferramentas de software e hardware otimiza a distribuição de energia, processa os dados fornecidos pela BMS e opera de acordo com os fatores apresentados pela instalação \cite{ MARCOSTECCA2020}.
 
--Os equipamentos auxiliares incluem o sistema de aquecimento, ventilação e ar condicionado (HVAC, \textit{Heating Ventilation, and Air Conditioning}), o sistema de controlo de supervisão e aquisição de dados (SCADA, \textit{Supervisory Control and Data Acquisition}), interruptores motorizados, sistemas de alarme de incêndio e sistemas de controlo e monitorização. Estes equipamentos garantem as condições de funcionamento adequadas para a BESS funcionar corretamente. O controlador lógico programável (PLC, \textit{Programmable Logic Controller}) dedica-se à coordenação do BESS e à regulação precisa dos fluxos de energia com a rede elétrica.
+-Os equipamentos auxiliares incluem o sistema de aquecimento, ventilação e ar condicionado (HVAC, \textit{Heating Ventilation, and Air Conditioning}), o sistema de controlo de supervisão e aquisição de dados (SCADA, \textit{Supervisory Control and Data Acquisition}), interruptores motorizados, sistemas de alarme de incêndio e sistemas de controlo e monitorização. Estes equipamentos garantem as condições de funcionamento adequadas para a BESS funcionar corretamente. O controlador lógico programável (PLC, \textit{Programmable Logic Controller}) dedica-se à coordenação do BESS e à regulação precisa dos fluxos de energia com a rede elétrica \cite{ MARCOSTECCA2020}\cite{Tycorun2025 }.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.9\textwidth]{REF59_3.png}
-    \caption{Componentes e estrutura de um sistema BESS de escala de serviço.}
+    \caption{Componentes e estrutura de um sistema BESS de escala de serviço.\cite{ Hesse2017}}
     \label{fig:bess_estrutura}
 \end{figure}
 
-
-\subsection{Topologias de acoplamento PV-BESS}
-\label{sec:Ch2.1.4}
-
-Quando a bateria está associada a um sistema fotovoltaico, a topologia de ligação pode influenciar a eficiência e o custo. \textcite{ Hesse2017} descreve três soluções habituais e, sistemas residenciais: 
-
--Acoplamento em CA: a bateria liga-se, através de um conversor CC/CC, ao seu próprio inversor/retificador, e o inversor fotovoltaico mantém-se independente. É mais fácil de instalar num sistema fotovoltaico já existente. 
-
--Acoplamento em barramento CC: o conversor da bateria liga-se ao barramento CC entre o rastreamento do ponto de máxima potência (MPPT, \textit{Maximum Power Point Tracking}) e o inversor da rede. 
-
--Acoplamento pelo MPPT (acoplamento ao gerador): a bateria liga-se através do conversor MPPT. Exige comunicação rápida e precisa entre a bateria e a ligação à rede.
-As duas soluções CC, normalmente, não se adaptam a sistemas exigentes, mas podem ser mais económicas em instalações novas, por precisarem apenas de um conversor CC/CA \cite{ Hesse2017}.
-
-\subsection{Gestão Térmica }
-\label{sec:Ch2.1.5}
-
-A temperatura é um dos fatores que apresentam uma grande influência no funcionamento e envelhecimento das células. Diferentes temperaturas dentro de um pack pode causar correntes desequilibradas e maior envelhecimento \cite{ Hesse2017}. Distinguem-se dois níveis, a gestão térmica da bateria (B-TMS, \textit{Battery Thermal Management System}) que controla a temperatura das células segundo valores absolutos, e a gestão térmica do sistema (S-TMS, \textit{System Thermal Management System}) que controla as condições do compartimento e atua como uma barreira entre o ambiente e sistema. Num contexto residencial PV-BESS, maioritariamente, é apenas usado arrefecimento passivo por ar, enquanto nos de maior escala, a base é o ar condicionado ativo \cite{ Hesse2017}. O S-TMS funciona durante todo o ano e, se se encontrar mal ajustado, pode afetar bastante o consumo energético do sistema. 
-
-\subsection{Parâmetros e métricas da BESS}
-\label{sec:Ch2.1.5}
+ 
+\subsection{Parâmetros de desempenho, degradação e vida útil}
+\label{sec:Ch2.1.3}
 
 A avaliação de um sistema de armazenamento de energia em baterias necessita de um acompanhamento de diversos parâmetros multidimensionais, que garantam o correto funcionamento do sistema. Esta avaliação pode ser expressa por três categorias essenciais e interligadas: (i) capacidade e desempenho, (ii) estado de operação e (iii) envelhecimento \cite{Nazaralizadeh2024}\cite{FEMP2023}.
 
-\subsubsection{Capacidade e desempenho}
-\label{sec:Ch2.1.5.1}
+
 
 A capacidade nominal $C_n$ de uma BESS é a carga que uma célula consegue fornecer, desde o estado de carga completa até à tensão de corte em e condições de referência. É um valor dado pelo fornecedor da BESS e medido em Ah. Ao nível do módulo, do rack e do sistema, a grandeza de referência é a energia, em kWh. A tensão nominal $V_n$\ é o nível de tensão indicado pelo fabricante, medido em volts. A tensão de corte $V_c$ é a tensão em que a bateria se encontra
-num estado de carga (SoC, \textit{State of Charge}) de 0\%. A energia nominal, $E_n$, em Wh e trata-se da capacidade nominal multiplicada pela tensão nominal:
+num estado de carga (SoC, \textit{State of Charge}) de 0\%. A energia nominal, $E_n$, em Wh e trata-se da capacidade nominal multiplicada pela tensão nominal, e pode ser calculada pela seguinte fórmula:
 
 
 \[
-E_n = C_n \times V_n
+E\_n = C\_n \times V\_n
 \]
 
-Estes valores, apesar de serem definidos pelos fabricantes, são influenciados pela idade da bateria, pela taxa de descarga e pela temperatura ambiente \cite{Ashok2022}. A energia útil, a que pode efetivamente ser utilizada, é inferior à energia nominal porque depende sempre do estado da bateria \cite{INTERNATIONALSTANDARDNORMEINTERNATIONALE2017}. 
+Nesta equação, $E_n$ representa a energia nominal, medida em watt-hora (Wh), $C_n$é a capacidade nominal e $V_n$ a tensão nominal. Ao nível do sistema a energia é normalmente medida em quilowatt-hora (kWh). A energia útil é, normalmente, inferior à energia nominal porque a operação é geralmente limitada por um estado de carga mínimo e máximo, definidos de forma a preservar a bateria e cumprir as condições de utilização. Estes valores, apesar de serem definidos pelos fabricantes, são influenciados pela idade da bateria, pela taxa de descarga e pela temperatura ambiente \cite{Ashok2022 }\cite{INTERNATIONALSTANDARDNORMEINTERNATIONALE2017}. 
 
-A potência nominal, $P_n$,  medida em W, define a potência máxima continua de carga ou descarga, limitada pela bateria e pelo sistema de conversão de potência. 
-O C-rate mede a velocidade a que a bateria pode ser carregada ou descarregada em relação à sua capacidade nominal, e influencia as perdas por polarização interna e os parâmetros do circuito equivalente \cite{ Allahham2022}. As capacidades de de C-rate podem variar bastante entre células e estão frequentemente ligadas à vida em ciclos.  A potência e o C-rate podem ser relacionados da seguinte forma:
-
-\[
-\text{Potência} \approx \text{Capacidade} \times C\text{-rate}
-\]
-
-Quando uma bateria apresenta um C-rate de 1C, significa que a bateria carrega ou descarrega totalmente a sua capacidade numa hora, enquanto uma BESS com 0,5C significa que o mesmo processo demora duas horas \cite{TLS}.  Neste tipo de sistemas os C-rate costumam variar entre 0,25C e 2C, mas costumam expressar outros valores \cite{Power}.
-O indicador de eficiência d ciclo completo (RTE, \textit{Round Trip Efficiency}) refere-se à relação entre a energia de saída e a energia de entrada num ciclo completo de carga e descarga. Este indicador reflete o impacto das perdas eletroquímicas, de conversão de energia e dos subsistemas auxiliares e representa a eficiência da conversão e transmissão de energia do sistema \cite{ Kyeremeh2026}:
+A potência nominal, $P_n$,  expressa em quilowatts (kW), define a potência máxima continua de carga ou descarga admissível.
+O C-rate mede a velocidade a que a bateria pode ser carregada ou descarregada em relação à sua capacidade nominal, e influencia as perdas por polarização interna e os parâmetros do circuito equivalente \cite{ Allahham2022}. Quando uma bateria apresenta um C-rate de 1C, significa que a bateria carrega ou descarrega totalmente a sua capacidade numa hora, enquanto uma BESS com 0,5C significa que o mesmo processo demora duas horas \cite{TLS }. Neste tipo de sistemas os C-rate costumam variar entre 0,25C e 2C, mas costumam expressar outros valores \cite{ Power }.
+O C-rate admissível depende da química, da temperatura, do estado de carga e das condições de operação, pelo que não deve ser assumido como constante para todas as baterias \cite{ Hesse2017}.  A potência e o C-rate podem ser relacionados da seguinte forma:
 
 
 \[
-\eta = \frac{E_{\text{discharge}}}{E_{\text{charge}}} \times 100\%
+P\_n \approx C\_{\mathrm{rate}} \times E\_{\mathrm{nom}}
 \]
 
-Onde $E_{\text{discharge}}$é a energia total descarregada e $E_{\text{charge}}$ é a energia total carregada durante um período completo \cite{ Kyeremeh2026}. A distinção entre CA e CC que pode não ser considerada desprezável. O RTE em CC é medido nos terminais da bateria e representa as perdas óhmicas e eletroquímicas nas células e módulos. Por outro lado, o RTE em CA é medido na interligação com a rede e inclui as perdas PCS e as perdas dos auxiliares, como a gestão térmica. 
+Em que $P_n$ representa a potência nominal em kW, $C_{\mathrm{rate}}$ representa a taxa de carga ou descarga em $\mathrm{h}^{-1}$ e $E_{\mathrm{nom}}$ representa a energia nominal em kWh.
+
+
+O indicador de eficiência d ciclo completo (RTE, \textit{Round Trip Efficiency}) refere-se à relação entre a energia de saída e a energia de entrada num ciclo completo de carga e descarga. Este indicador reflete o impacto das perdas eletroquímicas, de conversão de energia e dos subsistemas auxiliares e representa a eficiência da conversão e transmissão de energia do sistema \cite{ Kyeremeh2026}. Pode ser representada pela seguinte fórmula: 
+
+
+\[
+\eta = \frac{E\_{\text{discharge}}}{E\_{\text{charge}}} \times 100\%
+\]
+
+Nesta equação, $E_{\text{discharge}}$é a energia total descarregada e $E_{\text{charge}}$ é a energia total carregada durante um período completo em kWh \cite{ Kyeremeh2026}. Existe uma distinção entre a eficiência em corrente alternada (CA) e corrente contíua (CC). O RTE em CC é medido nos terminais da bateria e representa as perdas óhmicas e eletroquímicas nas células e módulos, mas não inclui necessariamente as perdas do conversor e dos equipamentos auxiliares. Por outro lado, o RTE em CA é medido na interligação com a rede e inclui as perdas PCS e as perdas dos auxiliares, como a gestão térmica que representam a parcela mais significativa do sistema. 
 
 Idealmente, esta métrica traduz um sistema mais eficiente, quanto maior próximo o valor estiver dos 100\%, no entanto, é mais frequente em sistemas com baterias de iões de lítio este indicador variar entre 80\% e 97,5\% \cite{ Lin2023}. O artigo \cite{ Kyeremeh2026} monstra dados de campo de uma rede em que RTE em CC se mantém entre 95\% e 97\%, enquanto a RTE em CA se situa entre 87\% a 90\%. Em contrapartida, existem estudos que apontam para valores inferiores, compreendidos entre 65\% a 70\%, consoante a tecnologia e contexto utilizado \cite{ Safarzadeh2026}\cite{ Kyeremeh2026}.
 
-A autodescarga da bateria representa a perda gradual da carga armazenada na ausência de uma carga elétrica externa. Ao contrário da descarga normal, que ocorre quando a bateria alimenta um dispositivo, a autodescarga resulta de reações eletroquímicas internas e de processos que ocorrem no interior da célula \cite{ BetterTechnologyGroupLimited2026}.
 
-\subsubsection{Estados de operação}
-\label{sec:Ch2.1.5.2}
 
-O estado de carga (SoC, \textit{State of Charge}) representam a percentagem restante de energia utilizável ainda disponível na bateria. É a relação entre a carga restante $Q_remain$ e a capacidade de referência $Q_rated$:
+
+O estado de carga (SoC, \textit{State of Charge}) representam a percentagem restante de energia utilizável ainda disponível na bateria. É a relação entre a carga restante $Q_remain$ e a capacidade de referência $Q_rated$, ambas medidas em Ah. Pode ser descrita pela fórmula seguinte:
 
 
 \[
-SoC = \frac{Q_{\text{remain}}}{Q_{\text{rated}}} \times 100\%
+SoC = \frac{Q\_{\text{remain}}}{Q\_{\text{rated}}} \times 100\%
 \]
 
 Segundo \textcite{ Zhao2023}, usa a capacidade nominal como referência, mas outros autores usam a capacidade máxima atual, o que faz o SoC voltar a atingir 100 \% numa bateria envelhecida. Os intervalos de estado de carga são normalmente compreendidos entre 10\% e 90\% para limitar a degradação e estender a vida útil da bateria \cite{ Safarzadeh2026}. A monitorização deste parâmetro evita a sobrecarga e a descarga profunda das células em perfis de operação dinâmicos.
 
-A integração em ampere-hora (método de integração da corrente ou método de contagem de Coulomb) estima o SoC da bateria através da carga e descarga acumuladas. Este é um do método mais fiável e permite estimar dinamicamente o SoC da bateria, logo é geralmente utilizado em aplicações reais \cite{ Zhao2023}:
+A integração em ampere-hora (método de integração da corrente ou método de contagem de Coulomb) estima o SoC da bateria através da carga e descarga acumuladas. Este é um do método mais fiável e permite estimar dinamicamente o SoC da bateria, logo é geralmente utilizado em aplicações reais e pode ser expresso pela seguinte fórmula \cite{ Zhao2023}:
 
 
 \[
-SoC = SoC_0 - \frac{1}{C_N} \int_0^t \eta I \, dt
+SoC = SoC\_0 - \frac{1}{C\_N} \int\_0^t \eta I \, dt
 \]
 
-Em que $SoC_0$ é o SoC inicial, $C_N$ é a capacidade nominal, $I$ é a corrente e $\eta$ é o fator de eficiência. 
+Em que $SoC_0$ é o SoC inicial, $C_N$ é a capacidade nominal, $I$ é a corrente e $\eta$ é o fator de eficiência expresso em percentagem. 
 A profundidade de descarga (DoD, \textit{Depth of Discharge}) indica a percentagem da bateria que é descarregada em relação à sua capacidade total. Este indicador é o complemento do SoC, logo é possível calcular o DoD da seguinte forma \cite{ Zhao2023}:
 
 
@@ -270,72 +261,140 @@ DoD = 1 - SoC
 
 Segundo a literatura, não é recomendável descarregar totalmente a bateria, pois pode danificar o sistema \cite{ Zhao2023}. Na literatura de envelhecimento, porém, a profundidade de descarga ou de ciclo refere-se à amplitude de cada ciclo, e é essa que entra nos modelos de degradação cíclica. 
 
+A Figura seguinte ilustra a diferença entre o estado de carga instantâneo e a perda gradual de capacidade ao longo dos ciclos. A distinção é relevante, o SoC descreve a energia disponível num determinado momento, enquanto o SoH descreve a condição da bateria relativamente à sua condição inicial.
 
-\subsubsection{Envelhecimento e vida útil}
-\label{sec:Ch2.1.5.3}
 
-O estado de saúde (SoH, \textit{State of Health}) quantifica a evolução da degradação, que se traduz em perda de capacidade e em aumento da resistência interna (esta última associada à perda de potência de pico) \cite{ Shamarova2022}. Em termos de capacidade, compara a capacidade medida atual com a nominal \cite{ Hesse2017}: 
+A Figura~\ref{fig:soc_estados} ilustra o estado de carga e a evolução da capacidade disponível da bateria.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{figures/SoC.png}
+    \caption{Estado de carga e evolução da capacidade da bateria ao longo dos ciclos \cite{ Zhao2023}. }
+    \label{fig:soc_estados}
+\end{figure}
+
+
+O estado de saúde (SoH, \textit{State of Health}) traduz a condição da bateria relativamente ao seu estado inicial. Uma forma comm de expressa é através da razão entre a capacidade máxima atual e a capacidade máxima inicial, conforme apresentado na seguinte equação: 
 
 
 \[
-SoH_{cap}(t) = \frac{C_{meas}^{0}}{C_{nom}^{0}}
+SoH\_{cap}(t) = \frac{C\_{meas}^{0}}{C\_{nom}^{0}}
 \]
 
+Onde $C_max(t)$ representa a capacidade máxima estimada no instante \textit{t} e $C_nom$ a capacidade nominal inicial \cite{Shamarova2022}\cite{ Hesse2017}. 
 O SoH serve de base para estimar a vida útil restante, e quanto menor o SoH, menor a energia utilizável da bateria. As taxas de degradação das baterias variam consoante a utilização, no estudo \cite{Andreotti2026} um sistema perdeu cerca de 1,37\% de capacidade nominal ao efetuar 365 ciclos completos num ano e perder aproximadamente o mesmo nos dois anos consecutivos. Por outro lado, outro estudo atingiu uma perda de 4,57\% ao longo de 23 meses e 490 ciclos completos \cite{Andreotti2026}. O estudo \cite{Rotas2026} analisou 1000 dias de funcionamento com dois perfis: num perfil normal o SoH desceu para 95,2\% e num perfil agressivo, com ciclos mais profundos e frequentes, para 93,5\%. A degradação não é linear no início e fim da vida, por este motivo é que modelos simplistas facilmente induzem em erro. 
 
 O fim da vida útil (EOL, \textit{End of Life}) representa o instante em que a bateria deixa de cumprir o desempenho exigido pela aplicação. Não significa que a bateria se torna inutilizável, mas que ultrapassou um limiar definido previamente e ligado ao SoH. A literatura indica a perda de 20\% da capacidade (SoH de 80\%) como critério habitual \cite{ Wu2022}.
 
 A vida útil remanescente (RUL, \textit{Remaining Useful Life}) é o tempo ou número de ciclos que faltam até o SoH atingir o limiar de EOL. A monitorização deste parâmetro permite prever o início de trajetórias de degradação acentuadas e não lineares \cite{Nazaralizadeh2024}. 
 
-Um ciclo representa uma sequência completa de carga e descarga. Numa BESS associado a um sistema fotovoltaico, a bateria raramente completa ciclos completos, carrega com o excedente solar e descarrega quando necessário, logo, as amplitudes variam de dia para dia \cite{ Mishra2020}. Por isso, a literatura recorre a ciclos equivalentes completos por ano para comparar estratégias de operação \cite{ Azuatalam2019}. 
 
 A degradação das baterias de iões de lítio resulta de dois regimes principais, o envelhecimento calendário, que ocorre durante os momentos de repouso ou de circuito aberto (sem passagem de corrente), e o envelhecimento cíclico que ocorre devido ao fluxo de corrente durante a carga ou descarga. Numa aproximação simples, as perdas de capacidade somam-se \cite{ Raj2020}\cite{ Hesse2017}. 
 
 
 
 \[
-C_{fade\,tot} \approx C_{fade\,calendar} + C_{fade\,cyclic}
+C\_{fade\,tot} \approx C\_{fade\,calendar} + C\_{fade\,cyclic}
 \]
 
 O envelhecimento ou degradação calendário representa toda a degradação irreversível que avança independentemente dos ciclos e que ocorrem durante os períodos de armazenamento ou de repouso. Ao longo do tempo, ocorrem reações químicas no interior das células da bateria que degradam os materiais ativos nos elétrodos e no eletrólito e ocorre degradação da capacidade. Uma delas é a formação de Interface de Eletrólito Sólido (SEI, \textit{Solid Electrolyte Interphase}) camada que se forma inicial e espontaneamente por decomposição de uma pequena quantidade de eletrólito em contacto com o ânodo e que, não sendo um isolante ideal, cresce lentamente e consome lítio ativo, com perda de capacidade e aumento da resistência \cite{ Hesse2017}\cite{ Yarimca2024}\cite{Asiri2025}. As temperaturas elevadas são determinantes, no estudo \cite{ Hesse2017}, um aumento de 10 K na temperatura do núcleo da bateria corresponde aproximadamente a duplicar o efeito do envelhecimento calendário. As temperaturas demasiado baixas também podem prejudicar a eficiência e desempenho da bateria. O SoC é outro fator principal pois armazenar baterias com elevados níveis de SoC durante períodos prolongados pode acelerar a degradação \cite{ Yarimca2024}\cite{Asiri2025}. 
 
 Já o envelhecimento cíclico resulta da utilização da bateria, ou seja, quando existe passagem de corrente, nas operações de carga e descarga \cite{ Raj2020}. Além do crescimento contínuo da SEI, inclui os efeitos mecânicos da inserção e da extração de lítio \cite{Arif2026}. Em regimes mais exigentes, sobretudo com baixa temperatura e carga rápida, pode ocorrer a deposição de lítio metálico no ânodo de grafite \cite{ Hesse2017}. Estes problemas provocam fissuras nas partículas dos elétrodos, perda de contacto elétrico e perda de material ativo \cite{Madabattula2026}. A degradação cíclica depende do DoD, do C-rate, da temperatura e da janela de SoC \cite{ Raj2020}\cite{Madabattula2026}. \textcite{ Hesse2017} acrescentam que o LFP revela estabilidade de ciclo superior à de outros cátodos de óxido metálico, e que as temperaturas ótimas de repouso e de operação podem ser contraditórias. Uma gama de conforto de cerca de 10 a 30 °C foi identificada para exemplos estacionários, mas depende da tecnologia e da aplicação.
 
-\subsection{Aplicações e serviços de rede}
-\label{sec:Ch2.1.6}
+Nos estudos técnico-económicos, a degradação posso ser dividida em três níveis de complexidade: (i) uma perda anual de capacidade fixa ou um limite de ciclos; (ii) modelos semiempíricos que combinam a degradação calendária e o cíclica em função da temperatura, do SoC e do DoD; e (iii) modelos eletroquímicos, mais detalhados, mas difíceis de integrar em otimização. Os modelos semiempíricos parametrizados para células LFP mostram que o envelhecimento calendário depende da temperatura e do SoC de armazenamento \cite{Xu2018} e que o cíclico depende da temperatura, do C-rate, do DoD e do SoC \cite{Naumann2018}. Naumann et al. observaram que ciclos curtos com SoC intermédio provocaram uma perda de capacidade inesperadamente forte, embora em parte reversível \cite{Naumann2018}. Isto reforça que, num sistema fotovoltaico com muitos ciclos parciais, o número de EFC não chega para estimar a vida útil. 
 
-Os sistemas de armazenamento de energia oferecem um conjunto de serviços de rede, nomeadamente a regulação de frequência, o apoio à tensão e a arbitragem energética \cite{ZhaoZ2023}\cite{ Zhao2023}. Na literatura, estes serviços dividem-se em serviços de curta duração, como o apoio à tensão, a regulação da frequência e o , \textit{black start}, e serviços de longa duração, como o \textit{peak shaving}, o alívio de constrangimentos e a deslocação de energia no tempo \cite{ Prakash2022}. \textcite{ Hesse2017} propuseram, para as baterias de iões de lítio, quatro famílias de aplicações: serviços de sistema, aplicações atrás do contador \textit{(behind-the-meter)}, comércio de energia e apoio à rede local com diferimento de investimento. No entanto, é possível que a mesma bateria acumule mais do que uma aplicação está diretamente relacionada com a otimização técnica, económica e a degradação da bateria \cite{ Zhao2023}.  
+Um ciclo representa uma sequência completa de carga e descarga. Numa BESS associado a um sistema fotovoltaico, a bateria raramente completa ciclos completos, carrega com o excedente solar e descarrega quando necessário, logo, as amplitudes variam de dia para dia \cite{ Mishra2020}. Por isso, a literatura recorre a ciclos equivalentes completos por ano para comparar estratégias de operação \cite{ Azuatalam2019}. 
 
-
-\subsubsection{Arbitragem energética}
-\label{sec:Ch2.1.6.1}
-
-A arbitragem energética consiste em comprar ou carregar energia enquanto o custo é reduzido, normalmente ocorre durante os períodos noturnos, e vender ou descarregar quando é mais elevado \cite{ZhaoZ2023}. O valor da arbitragem depende da eficiência do sistema, dos preços da eletricidade, dos custos de transmissão e de outros fatores \cite{ Al-Hallaj2018}. 
-
-Hou e Bunn, \cite{Hou2024}, mostram que, na maior parte dos modelos de negócio das baterias, a arbitragem corresponde à aplicação que gera maiores vantagens económicas e serve como referência para com as restantes aplicações. Uma das principais limitações deste tipo de abordagem é que, devido aos custos elevados de aquisição da BESS, a arbitragem isoladamente não recupera estes custos num curto intervalo de tempo, sendo mais vantajosos quando utilizada em paralelo com serviços auxiliares \cite{ Al-Hallaj2018}. 
-
-Os padrões de preços estão a mudar, \cite{ Hesse2017} explicam que, durante décadas, as oscilações diárias da carga criaram um padrão de arbitragem muito atrativo para a bombagem hidroelétrica, mas o aumento da produção fotovoltaica durante o dia atenuou essas variações e, em alguns casos, criou padrões, como a \textit{duck curve} da Califórnia, com preços baixos ao meio-dia e subida acentuada ao fim da tarde. Estes padrões podem afetar a rentabilidade da arbitragem e exigir armazenamento de resposta mais rápida, e a arbitragem com flutuações de curta duração pode ser viável para baterias de iões de lítio. Como exemplos de mercado, os relatórios da Modo Energy indicam que, na Califórnia, a arbitragem diária representou 72\% das receitas grossistas das baterias em 2024, um aumento considerável comparando com os 64\% em 2023 \cite{Hou2024}. E, no Texas, 76\% em 2025, comparado com os 25\% no ano anterior. 
-
-\subsubsection{Regulação da rede (frequência e tensão)}
-\label{sec:Ch2.1.6.2}
-
-Apesar das fontes de energia renováveis serem fundamentais para a descarbonização, a sua implementação desafia a fiabilidade e flexibilidade dos sistemas elétricos. A inércia do sistema diminui e a estabilidade da frequência torna-se um problema relevante, pelo que são fundamentais os serviços de controlo de frequência (FCAS, \textit{frequency control ancillary services}) adequados \cite{Garttan2025}. 
-Os sistemas de armazenamento de energia, como são uma opção de resposta rápida e precisa à procura da instalação, são considerados uma boa forma de manter a estabilidade da rede e representam uma boa opção para FCAS \cite{Garttan2025}. \textcite{ Hesse2017} indicam que as BESS reagem em escala de milissegundos e que, na compensação de flutuações de muito curta duração, já se mostraram tecnicamente maduras e potencialmente superiores economicamente, à adaptação do despacho de centrais convencionais.
-
-O estudo \textcite{Zhao2023} dá especial importância, para curta duração, ao apoio à tensão e o black start, que é uma aplicação de reserva que ocorre após um apagão, e tem como principal objetivo restabelecer o funcionamento da rede com base em recursos capazes de arrancar independentemente dela \cite{ Zhao2023}. Segundo \textcite{ Hesse2017}, as baterias de iões de lítio são adequadas ao black start pela elevada potência nominal e pela baixa autodescarga. No apoio à tensão local, muitos países não têm um esquema de remuneração direta, pelo que os operadores de rede equacionam o armazenamento quando o custo de alternativas excede o da BESS.
+O número de ciclos equivalentes completos (EFC, \textit{Equivalent Full Cycles}), é o indicador que relaciona a energia total processada pela bateria com a sua capacidade de referência, permitindo comparar regimes de utilização que incluem ciclos parciais. O número de EFC, isoladamente, não descreve toda a degradação, ou seja, dois regimes com o mesmo número de ciclos equivalentes podem produzir envelhecimento diferente quando apresentam profundidades de descarga, temperaturas ou estados de carga distintos. Por conseguinte, a degradação deve ser considerada no dimensionamento e na simulação económica \cite{ Mishra2020}\cite{ Raj2020}\cite{ Azuatalam2019}. 
 
 
-\subsubsection{Peak Shaving }
-\label{sec:Ch2.1.6.3}
 
-Peak Shaving é a redução da potência pedida à rede nas horas de maior consumo, descarregando a bateria nesses períodos. \textcite{ Aimone2018} descreve esta aplicação como tendo os mesmos objetivos que os do deslocamento de carga, mas com uma escala temporal mais curta do que várias horas.  Peak Shaving consiste em nivelar a curva de carga, reduzindo a carga de pico e transferindo-a para um período fora do pico, e as características da BESS tornam-no uma ótima solução \cite{ Prakash2022}. \textcite{ Hesse2017} explicam o interesse para clientes industriais, pois permite pagar em separado a energia consumida e a potência de ponta, o que pode reduzir bastante a fatura ao reduzir o pico. 
+\section{Integração de BESS em instalações com produção fotovoltaica}
+\label{sec:Ch2.2}
 
-\subsubsection{Integração com renováveis }
-\label{sec:Ch2.1.6.4}
+A associação de uma BESS a uma instalação fotovoltaica permite gerir a diferença temporal entre a produção solar e o consumo elétrico da instalação. Quando a produção fotovoltaica excede a carga instantânea, a energia excedentária pode ser armazenada em vez de ser imediatamente injetada na rede ou desperdiçada. Posteriormente, quando a produção solar diminui ou o consumo aumenta, a energia armazenada pode ser disponibilizada às cargas de forma a diminuir a necessidade de importação de energia da rede. A utilidade desta solução depende da frequência e magnitude dos excedentes, da existência de consumo em períodos posteriores, da eficiência da bateria e do valor económico atribuído à energia autoconsumida e à energia exportada \cite{ Luthander2016}\cite{ Luthander2015}.
 
+
+
+
+\subsection{Configurações e topologias de ligação PV-BESS}
+\label{sec:Ch2.2.1}
+
+Quando a bateria está associada a um sistema fotovoltaico, a topologia de ligação pode influenciar a eficiência e o custo. \textcite{ Hesse2017} descreve três soluções habituais e, sistemas residenciais: 
+
+-No acoplamento em CA, o sistema fotovoltaico mantém o seu inversor e a bateria é ligada à instalação através de um conversor bidirecional próprio. Esta configuração é particularmente flexível quando se pretende adicionar armazenamento a uma instalação fotovoltaica existente, porque permite manter grande parte da infraestrutura instalada. Em contrapartida, a energia pode atravessar etapas adicionais de conversão entre CC e CA, o que deve ser considerado na avaliação das perdas.
+-No acoplamento em CC, a bateria e o gerador fotovoltaico partilham um barramento de corrente contínua e recorrem, em geral, a um inversor híbrido ou a uma arquitetura de conversão comum. Esta solução pode reduzir o número de conversões em determinadas trajetórias de energia e ser competitiva em instalações novas. Contudo, exige compatibilidade entre o inversor, o sistema de gestão da bateria e o gerador fotovoltaico, podendo introduzir limitações associadas à potência do conversor e ao controlo dos fluxos energéticos.
+A opção entre CA e CC não deve ser feita apenas com base na eficiência nominal dos conversores. É necessário avaliar a infraestrutura fotovoltaica existente, a potência máxima de carga e descarga, a possibilidade de expansão, os limites de injeção na rede, os custos de instalação e manutenção e a compatibilidade das interfaces de comunicação. Em instalações já equipadas com produção fotovoltaica, o acoplamento em CA pode simplificar a integração. Numa instalação nova, o acoplamento em CC pode ser avaliado como alternativa, desde que a arquitetura global satisfaça os requisitos operacionais \cite{ Hesse2017}KHALID \cite{ Khalid2021}. 
+
+
+\subsection{Aplicações e estratégias de gestão energética}
+\label{sec:Ch2.2.2}
+
+Os sistemas de armazenamento de energia oferecem um conjunto de serviços de rede, nomeadamente a regulação de frequência, o apoio à tensão e a arbitragem energética \cite{ZhaoZ2023}\cite{ Zhao2023}. Na literatura, estes serviços dividem-se em serviços de curta duração, como o apoio à tensão, a regulação da frequência e o , \textit{black start}, e serviços de longa duração, como o \textit{peak shaving}, o alívio de constrangimentos e a deslocação de energia no tempo \cite{ Prakash2022}. \textcite{ Hesse2017} propuseram, para as baterias de iões de lítio, quatro famílias de aplicações: serviços de sistema, aplicações atrás do contador \textit{(behind-the-meter)}, comércio de energia e apoio à rede local com diferimento de investimento. No entanto, é possível que a mesma bateria acumule mais do que uma aplicação está diretamente relacionada com a otimização técnica, económica e a degradação da bateria \cite{ Zhao2023}\cite{ Ratshitanga2024}\cite{ Prakash2022}.  
+
+
+-Aumento do autoconsumo fotovoltaico. 
+Nesta estratégia, a energia fotovoltaica é prioritariamente utilizada para alimentar as cargas da instalação. Quando existe excedente, a BESS é carregada até atingir o limite de SoC ou de potência. Se a produção fotovoltaica for inferior à carga, a bateria pode descarregar para reduzir a energia importada da rede. A estratégia é especialmente relevante quando o preço evitado da eletricidade comprada é superior ao valor que seria recebido pela injeção do excedente. No entanto, o aumento do autoconsumo não deve ser confundido com uma melhoria automática da rentabilidade: a energia armazenada sofre perdas e a bateria representa um investimento adicional \cite{ Luthander2016}\cite{ Azuatalam2019}\cite{ Prakash2022}\cite{ Ratshitanga2024}. 
+
+-Gestão de excedentes fotovoltaicos. 
+O armazenamento permite reduzir a injeção de excedentes na rede e utilizar parte dessa energia num período posterior. O benefício depende do perfil de produção e consumo e da possibilidade da bateria descarregar antes do início de um novo período de excedente. Uma bateria sobredimensionada pode permanecer parcialmente carregada durante longos períodos, enquanto uma bateria demasiado pequena pode atingir rapidamente o limite de SoC e deixar de absorver energia. A avaliação deve, por isso, considerar os excedentes efetivamente observados em cada intervalo temporal, e não apenas a energia fotovoltaica total produzida ao longo do ano \cite{ Azuatalam2019}. 
+
+-Arbitragem energética
+A arbitragem energética consiste em comprar ou carregar energia enquanto o custo é reduzido, normalmente ocorre durante os períodos noturnos, e vender ou descarregar quando é mais elevado \cite{ZhaoZ2023 }. O valor da arbitragem depende da eficiência do sistema, dos preços da eletricidade, dos custos de transmissão e de outros fatores \cite{ Al-Hallaj2018}. 
+
+\textcite{Hou2024}, mostram que, na maior parte dos modelos de negócio das baterias, a arbitragem corresponde à aplicação que gera maiores vantagens económicas e serve como referência para com as restantes aplicações. Uma das principais limitações deste tipo de abordagem é que, devido aos custos elevados de aquisição da BESS, a arbitragem isoladamente não recupera estes custos num curto intervalo de tempo, sendo mais vantajosos quando utilizada em paralelo com serviços auxiliares \cite{ Al-Hallaj2018}. 
+
+Os padrões de preços estão a mudar, \textcite{Hesse2017}explicam que, durante décadas, as oscilações diárias da carga criaram um padrão de arbitragem muito atrativo para a bombagem hidroelétrica, mas o aumento da produção fotovoltaica durante o dia atenuou essas variações e, em alguns casos, criou padrões, como a \textit{duck curve} da Califórnia, com preços baixos ao meio-dia e subida acentuada ao fim da tarde. Estes padrões podem afetar a rentabilidade da arbitragem e exigir armazenamento de resposta mais rápida, e a arbitragem com flutuações de curta duração pode ser viável para baterias de iões de lítio. Como exemplos de mercado, os relatórios da Modo Energy indicam que, na Califórnia, a arbitragem diária representou 72\% das receitas grossistas das baterias em 2024, um aumento considerável comparando com os 64\% em 2023 \cite{Hou2024 }. E, no Texas, 76\% em 2025, comparado com os 25\% no ano anterior. 
+
+-Regulação da rede (frequência e tensão)
+Apesar das fontes de energia renováveis serem fundamentais para a descarbonização, a sua implementação desafia a fiabilidade e flexibilidade dos sistemas elétricos. A inércia do sistema diminui e a estabilidade da frequência torna-se um problema relevante, pelo que são fundamentais os serviços de controlo de frequência (FCAS, \textit{frequency control ancillary services}) adequados \cite{Garttan2025 }. Os sistemas de armazenamento de energia, como são uma opção de resposta rápida e precisa à procura da instalação, são considerados uma boa forma de manter a estabilidade da rede e representam uma boa opção para FCAS \cite{Garttan2025 }. \textcite{Hesse2017} indicam que as BESS reagem em escala de milissegundos e que, na compensação de flutuações de muito curta duração, já se mostraram tecnicamente maduras e potencialmente superiores economicamente, à adaptação do despacho de centrais convencionais.
+O estudo \textcite{Zhao2023} dá especial importância, para curta duração, ao apoio à tensão e o black start, que é uma aplicação de reserva que ocorre após um apagão, e tem como principal objetivo restabelecer o funcionamento da rede com base em recursos capazes de arrancar independentemente dela \cite{ Zhao2023}. Segundo  \textcite{Hesse2017}, as baterias de iões de lítio são adequadas ao black start pela elevada potência nominal e pela baixa autodescarga. No apoio à tensão local, muitos países não têm um esquema de remuneração direta, pelo que os operadores de rede equacionam o armazenamento quando o custo de alternativas excede o da BESS.
+
+-\textit{Peak Shaving} 
+\textit{Peak Shaving}, ou redução da potência de ponta, é a redução da potência pedida à rede nas horas de maior consumo, descarregando a bateria nesses períodos. \textcite{Aimone2018 }descreve esta aplicação como tendo os mesmos objetivos que os do deslocamento de carga, mas com uma escala temporal mais curta do que várias horas.  Peak Shaving consiste em nivelar a curva de carga, reduzindo a carga de pico e transferindo-a para um período fora do pico, e as características da BESS tornam-no uma ótima solução \cite{ Prakash2022}. \textcite{Hesse2017} explicam o interesse para clientes industriais, pois permite pagar em separado a energia consumida e a potência de ponta, o que pode reduzir bastante a fatura ao reduzir o pico. 
+
+
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{figures/peak.png}
+    \caption{Aplicação tipica de uma BESS para Peak Shaving \cite{ Prakash2022}.}
+    \label{fig:peak_shaving}
+\end{figure}
+
+
+
+-Backup e continuidade do serviço
+A BESS pode ainda disponibilizar energia a cargas críticas durante falhas de fornecimento, desde que a instalação disponha de uma arquitetura elétrica preparada para operação em ilha, dispositivos de comutação e funções de controlo adequadas. A capacidade de backup não existe em todas as baterias ligadas à instalação. O seu correto funcionamento depende do inversor, da proteção, da ligação das cargas críticas e da energia reservada para este fim \cite{ Prakash2022}\cite{ Marchgraber2020}. 
+
+-Acumulação de serviços
+\textit{Value stacking}, ocorre quando a mesma bateria pode integrar várias aplicações em simultâneo, e a literatura propõe a análise através de perfis de operação \cite{ Zhao2023}. \textcite{ Hesse2017} observam que um sistema dedicado a uma só aplicação tem períodos de inatividade consideráveis, e que combinar aplicações aumenta a utilização e permite benefícios económicos. Na maioria dos casos, o aumento de lucro excede o custo da degradação adicional. O desafio está em controlar a bateria para servir várias tarefas em simultâneo e em cumprir as restrições regulatórias quando há vários intervenientes \cite{ Hesse2017}. 
+
+
+\subsection{Caracterização e análise de perfis energéticos }
+\label{sec:Ch2.3}
+
+A análise dos perfis energéticos constitui uma etapa central no estudo de viabilidade de uma BESS. O dimensionamento não deve ser determinado exclusivamente pelo consumo anual ou pela potência instalada de produção fotovoltaica, uma vez que estes valores não revelam a coincidência temporal entre a produção e a utilização da energia. É necessário analisar a evolução do consumo e da produção ao longo do tempo, identificando períodos de excedente, défice, máximos de potência e variações entre dias úteis, fins de semana e estações do ano \cite{ Luthander2015}\cite{ Azuatalam2019}. 
+
+\subsubsection{Perfis de consumo e produção fotovoltaica}
+\label{sec:Ch2.3.1}
+
+A caracterização energética de uma instalação deve considerar, sempre que possível, os registos de consumo, produção fotovoltaica, importação e exportação de energia e potência máxima. Estes dados permitem compreender o comportamento da instalação e identificar oportunidades de melhoria. A análise deve distinguir dias úteis e fins de semana, períodos de funcionamento, sazonalidade, paragens, férias e alterações operacionais, uma vez que o perfil pode variar significativamente entre diferentes tipos de edifícios e atividades \cite{Rotas2026 }. 
+
+Os sistemas fotovoltaicos convertem diretamente a radiação solar em energia elétrica através do efeito fotovoltaico em materiais semicondutores. Os módulos são constituídos por células fotovoltaicas, frequentemente de silício cristalino, interligadas em série e paralelo para obter os níveis de tensão e corrente pretendidos. Geralmente, cada célula de silício produz uma tensão de circuito aberto de aproximadamente 0,5 a 0,7 V. De forma a obter correntes e tensões operacionais, as células são interligadas em configurações de série e paralelo, de modo a criar módulos.
+
+A corrente contínua produzida pelos módulos é convertida em corrente alternada por um inversor, de forma a ser compatível com a instalação elétrica \cite{ Safarzadeh2026}. Adicionalmente, o inversor pode incluir um sistema de seguimento do ponto de máxima potência (MPPT, Maximum Power Point Tracking), que ajusta o ponto de funcionamento do gerador fotovoltaico em função das condições de irradiância e temperatura. (14)
+A produção fotovoltaica apresenta uma variabilidade diária, sazonal e meteorológica. A irradiância solar corresponde à potência da radiação solar incidente por unidade de área, sendo expressa em watts por metro quadrado ($\mathrm{W}/\mathrm{m}^{2}$). A irradiação corresponde à energia recebida por unidade de área durante um intervalo de tempo, sendo normalmente expressa em quilowatt-hora por metro quadrado (kWh/m²). (B)  Ambas variam de acordo com a hora do dia, a localização, a estação do ano, as condições atmosféricas e a orientação dos módulos. 
+A irradiância influencia diretamente a corrente produzida, enquanto a temperatura das células condiciona a tensão e o rendimento do módulo.
+Entre os fatores que afetam o desempenho dos sistemas fotovoltaicos encontram-se a irradiância, a temperatura do módulo, o sombreamento, a acumulação de poeiras e contaminantes na superfície (soiling), a inclinação e orientação dos módulos, o desajuste entre módulos, as perdas na cablagem e a eficiência do inversor. A acumulação de sujidade reduz a radiação que alcança as células, mas a precipitação constitui um mecanismo natural de remoção de partículas, podendo contribuir para limitar a acumulação de sujidade. Contudo, a eficácia deste processo depende da frequência e intensidade da chuva, da inclinação dos módulos e das características dos contaminantes. (19) (B)
+A temperatura constitui outro fator importante pois o aumento da temperatura das células tende a reduzir a tensão e a potência máxima disponibilizada pelos módulos de silício. Assim sendo, os painéis de silício convencionais sofrem, de forma geral, uma perda de eficiência de 0,4 a 0,5\% por cada aumento de 1ºC na temperatura do módulo. As temperaturas mais elevadas nos módulos podem acelerar a degradação dos materiais, consequentemente, reduzindo a vida útil do módulo. (B) (17) Por outro lado, se a velocidade do vento estiver entre 2,8 a 10 m/s é possível proporcionarem um arrefecimento reduzindo a temperatura dos módulos e aumentando a produção de energia. (18)       
+A escolha da inclinação, que corresponde ao ângulo formado entre o plano do módulo e o plano horizontal, deve ser tida em consideração como um fator fundamental na futura eficiência do sistema. Neste contexto, González-González et al. (2022) analisaram diferentes métodos de determinação da inclinação ótima dos módulos fotovoltaicos, utilizando dados de diversas cidades da Península Ibérica. Os resultados indicaram que a adoção de uma inclinação fixa de 34° permitia limitar as perdas anuais de produção a menos de 1\% relativamente à inclinação ótima determinada no estudo. Este resultado demonstra que pequenas diferenças relativamente ao ângulo ótimo podem ter um impacto reduzido na produção anual, embora o efeito dependa da localização e das restantes condições de instalação. (D)
+Para a caracterização preliminar e a estimativa da produção fotovoltaica, podem ser utilizadas ferramentas como o Photovoltaic Geographical Information System (PVGIS), disponibilizado pelo Joint Research Centre da Comissão Europeia. O PVGIS permite estimar a produção de sistemas fotovoltaicos para uma localização e parâmetros de instalação específicos, sendo útil quando não existem registos de produção suficientemente longos, ou com a precisão que se pretende. No entanto, uma estimativa baseada em dados meteorológicos não substitui em termos de exatidão os valores medidos.  (72) 
+A Figura W apresenta um exemplo de produção fotovoltaica mensal para um sistema de 1 quilowatt-pico (kWp) no Porto, considerando os parâmetros identificados no documento de origem que são, inclinação de 36° e perdas de sistema de 14\%. O gráfico deixa claro uma variação sazonal da produção, com valores superiores nos meses de maior disponibilidade de radiação solar e valores inferiores no inverno. Apesar dos valores serem entendidos como um exemplo de simulação e não como uma previsão para qualquer instalação, é necessário ter em consideração que instalações reias têm um comportamento semelhante, apesar de depender da produção real depende da localização exata, orientação, sombreamento, tecnologia e estado de manutenção. (rever imagem)
+
+\\\\\\\\\\\\\\\\\\
 Uma das principais utilizações das BESS é absorver os excedentes de produção de energia renovável quando estes ultrapassam a capacidade ou consumo da instalação. Esta energia é libertada quando a produção renovável desce e a procura da instalação não. Podem também atenuar variações rápidas de potência \cite{ Prakash2022}\cite{ Ratshitanga2024}. Para sistemas residenciais, \cite{ Hesse2017}, em 2017 concluem que, com os custos de investimento e de degradação, o aumento do autoconsumo através de BESS só era economicamente viável em regiões com baixa remuneração de injeção e tarifas de retalho elevadas.
-
-
 
 \subsubsection{Backup e resiliência }
 \label{sec:Ch2.1.6.5}
@@ -349,14 +408,14 @@ Esta funcionalidade assume particular importância em instalações onde a conti
 A mesma bateria pode integrar várias aplicações em simultâneo, e a literatura propõe a análise através de perfis de operação \cite{ Zhao2023}. \textcite{ Hesse2017} observam que um sistema dedicado a uma só aplicação tem períodos de inatividade consideráveis, e que combinar aplicações aumenta a utilização e permite somar os lucros. Na maioria dos casos, o aumento de lucro excede o custo da degradação adicional. O desafio está em controlar a bateria para servir várias tarefas em simultâneo e em cumprir as restrições regulatórias quando há vários intervenientes \cite{ Hesse2017}. 
 
 
-\subsection{Dimensionamento, estratégias de despacho e otimização}
-\label{sec:Ch2.1.7}
+\subsection{Dimensionamento e otimização de sistemas BESS}
+\label{sec:Ch2.4}
 
  Dimensionar uma BESS consiste em definir a energia, expressa em kWh, e a potência, expressa em kW, do sistema de baterias de forma a cumprir os requisitos e objetivos da aplicação e limitando os custos ao menor possível. \textcite{ Hesse2017} identificam o dimensionamento como um critério de otimização do sistema, porque influenciam o investimento inicial, as receitas e eventual substituição das baterias. Esta dependência entre o tamanho e a forma como a bateria é operada é bastante relevante na literatura, e o sistema estar bem ou mal dimensionado é diretamente proporcional com o a estratégia de despacho e o perfil de carga \cite{ Hesse2017}.
 
 
-\subsubsection{Critérios de dimensionamento}
-\label{sec:Ch2.1.7.1}
+\subsubsection{Critérios e restrições de dimensionamento}
+\label{sec:Ch2.4.1}
 
 O mais usado em sistemas fotovoltaicos com armazenamento é o aumento do autoconsumo (SC, \textit{Self-Consumption}) e da autossuficiência (SS, \textit{Self-Sufficiency}). O estudo, \cite{ Luthander2015}, quando abordou autoconsumo em edifícios, concluiu que a maioria dos estudos analisa os sistemas fotovoltaico e bateria em conjunto, e que é possível que o autoconsumo relativo aumente 13\% a 24\% com uma bateria com capacidade de 0,5 a 1 kWh por cada kW de painel fotovoltaico (PV) instalado. Além disto, pode aumentar de 2\% a 15\% com a gestão da procura (DSM, \textit{Demand side management}), quando comparado com o autoconsumo inicial. \textcite{Cillari2021} apresenta dados reais de dois edifícios e concluem que um sistema de armazenamento é fundamental para maximizar o autoconsumo e reduzir custos associados com a energia consumida. Já \cite{Weniger2014} identifica uma ligação, aumentar a potência, em kW do PV tende a aumentar a autossuficiência, mas a reduzir o autoconsumo relativo, mas referem que a implementação de uma bateria pode resolver este problema.
 
@@ -364,7 +423,7 @@ Os indicadores mais comuns para são o valor atual líquido (NPV, \textit{Net Pr
 
 
 \[
-NPV = -C_0 + \sum_{n=1}^{N} \frac{C_n}{(1+r)^n}
+NPV = -C\_0 + \sum\_{n=1}^{N} \frac{C\_n}{(1+r)^n}
 \]
 
 Em que $C_0$ é o investimento inicial, $C_n$ representa o fluxo de caixa anual, ou seja, a poupança na fatura energética mais a receita da injeção de energia na rede e $r$ é a taxa de desconto. De forma a comprar tecnologias de armazenamento, utiliza-se o LCOE \cite{Azuatalam2019}. \textcite{Jlch2016} mostra que, para a maioria das tecnologias, a energia descarregada e o custo da eletricidade de carga são os fatores mais influentes no LCOS. 
@@ -375,8 +434,8 @@ O dimensionamento também deve ter em consideração que a energia utilizável d
 
 
 
- \subsubsection{Métodos de dimensionamento }
-\label{sec:Ch2.1.7.2}
+ \subsubsection{Métodos de simulação e otimização }
+\label{sec:Ch2.4.2}
 
 A literatura divide-se em três níveis de dimensionamento que se distinguem por complexidade:
 
@@ -389,8 +448,8 @@ A literatura divide-se em três níveis de dimensionamento que se distinguem por
 No estudo de \cite{Azuatalam2019}, é apresenta uma limitação comum em muitos estudos, que se trata de a considerar o dimensionamento de uma bateria como um modelo linear, com eficiência constante, pode reduzir a credibilidade do dimensionamento, e sobrestimar o desempenho económico, os autores utilizam uma eficiência de carga/descarga de 91\% e referem à eficiência real depende do SoC, da temperatura e da potência. 
 
 
-\subsubsection{Estratégias de despacho}
-\label{sec:Ch2.1.7.3}
+\subsubsection{Estratégias de carga e descarga}
+\label{sec:Ch2.4.3}
 
 As estratégias de despacho definem quando a bateria carrega e descarrega \cite{Azuatalam2019}. Uma das principais é a heurística por regras, que pretende a maximização do autoconsumo (SCM, \textit{Self-Consumption Maximization}), ou seja, a produção PV primeiro serve a carga, o excedente PV carrega a bateria e a energia que sobra é injetada na rede. Neste caso, a bateria descarrega quando a carga da instalação ultrapassa a produção PV. 
 
@@ -405,10 +464,7 @@ A arbitragem por tarifa horária (ToUA, \textit{Time-of-use Arbitrage}) consiste
 Incluir a degradação altera o tamanho e a estratégia ótimos \cite{Azuatalam2019}. \textcite{Azuatalam2019} usam o simulador SimSES, que combina envelhecimento calendário e cíclico com base em SoC, temperatura, profundidade de ciclo, C-rate e contagem de Ah, e produz o SoH, os ciclos equivalentes anuais e a vida útil esperada.
 (…)
 
-\subsubsection{Contexto regulatório em Portugal}
-\label{sec:Ch2.1.7.5}
 
-O enquadramento é dado pelo Decreto-Lei n.º 15/2022, de 14 de janeiro, que organiza o Sistema Elétrico Nacional e inclui o regime do autoconsumo (UPAC e comunidades de energia renovável), regulamento do Autoconsumo do setor elétrico (n.º 815/2023) e pelas alterações do Decreto-Lei n.º 99/2024, que clarificou conceitos do regime do armazenamento, e pela Lei n.º 29/2026, de 23 de junho, que alterou o licenciamento das UPAC. (…)
 
 
 
@@ -419,15 +475,25 @@ O enquadramento é dado pelo Decreto-Lei n.º 15/2022, de 14 de janeiro, que org
 
 
 
-\subsection{Aspetos económicos}
-\label{sec:Ch2.1.8}
+\subsection{Avaliação técnico-económica de sistemas de armazenamento}
+\label{sec:Ch2.5}
 
+\subsubsection{Custos de investimento, operação e manutenção }
+\label{sec:Ch2.5.1}
 
+\subsubsection{Indicadores de viabilidade económica }
+\label{sec:Ch2.5.2}
+
+\subsubsection{Análise de sensibilidade e incerteza}
+\label{sec:Ch2.5.3}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%
 
+\subsubsection{Enquadramento regulamentar e tarifário em Portugal}
+\label{sec:Ch2.6}
 
+O enquadramento é dado pelo Decreto-Lei n.º 15/2022, de 14 de janeiro, que organiza o Sistema Elétrico Nacional e inclui o regime do autoconsumo (UPAC e comunidades de energia renovável), regulamento do Autoconsumo do setor elétrico (n.º 815/2023) e pelas alterações do Decreto-Lei n.º 99/2024, que clarificou conceitos do regime do armazenamento, e pela Lei n.º 29/2026, de 23 de junho, que alterou o licenciamento das UPAC. (…)
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %\clearpage

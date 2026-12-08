@@ -204,7 +204,7 @@ num estado de carga (SoC, \textit{State of Charge}) de 0\%. A energia nominal, $
 
 
 \[
-E_n = C_n \times V_n
+E\_n = C\_n \times V\_n
 \]
 
 Nesta equação, $E_n$ representa a energia nominal, medida em watt-hora (Wh), $C_n$é a capacidade nominal e $V_n$ a tensão nominal. Ao nível do sistema a energia é normalmente medida em quilowatt-hora (kWh). A energia útil é, normalmente, inferior à energia nominal porque a operação é geralmente limitada por um estado de carga mínimo e máximo, definidos de forma a preservar a bateria e cumprir as condições de utilização. Estes valores, apesar de serem definidos pelos fabricantes, são influenciados pela idade da bateria, pela taxa de descarga e pela temperatura ambiente \cite{Ashok2022 }\cite{INTERNATIONALSTANDARDNORMEINTERNATIONALE2017}. 
@@ -215,7 +215,7 @@ O C-rate admissível depende da química, da temperatura, do estado de carga e d
 
 
 \[
-P_n \approx C_{\mathrm{rate}} \times E_{\mathrm{nom}}
+P\_n \approx C\_{\mathrm{rate}} \times E\_{\mathrm{nom}}
 \]
 
 Em que $P_n$ representa a potência nominal em kW, $C_{\mathrm{rate}}$ representa a taxa de carga ou descarga em $\mathrm{h}^{-1}$ e $E_{\mathrm{nom}}$ representa a energia nominal em kWh.
@@ -225,7 +225,7 @@ O indicador de eficiência d ciclo completo (RTE, \textit{Round Trip Efficiency}
 
 
 \[
-\eta = \frac{E_{\text{discharge}}}{E_{\text{charge}}} \times 100\%
+\eta = \frac{E\_{\text{discharge}}}{E\_{\text{charge}}} \times 100\%
 \]
 
 Nesta equação, $E_{\text{discharge}}$é a energia total descarregada e $E_{\text{charge}}$ é a energia total carregada durante um período completo em kWh \cite{ Kyeremeh2026}. Existe uma distinção entre a eficiência em corrente alternada (CA) e corrente contíua (CC). O RTE em CC é medido nos terminais da bateria e representa as perdas óhmicas e eletroquímicas nas células e módulos, mas não inclui necessariamente as perdas do conversor e dos equipamentos auxiliares. Por outro lado, o RTE em CA é medido na interligação com a rede e inclui as perdas PCS e as perdas dos auxiliares, como a gestão térmica que representam a parcela mais significativa do sistema. 
@@ -239,7 +239,7 @@ O estado de carga (SoC, \textit{State of Charge}) representam a percentagem rest
 
 
 \[
-SoC = \frac{Q_{\text{remain}}}{Q_{\text{rated}}} \times 100\%
+SoC = \frac{Q\_{\text{remain}}}{Q\_{\text{rated}}} \times 100\%
 \]
 
 Segundo \textcite{ Zhao2023}, usa a capacidade nominal como referência, mas outros autores usam a capacidade máxima atual, o que faz o SoC voltar a atingir 100 \% numa bateria envelhecida. Os intervalos de estado de carga são normalmente compreendidos entre 10\% e 90\% para limitar a degradação e estender a vida útil da bateria \cite{ Safarzadeh2026}. A monitorização deste parâmetro evita a sobrecarga e a descarga profunda das células em perfis de operação dinâmicos.
@@ -248,7 +248,7 @@ A integração em ampere-hora (método de integração da corrente ou método de
 
 
 \[
-SoC = SoC_0 - \frac{1}{C_N} \int_0^t \eta I \, dt
+SoC = SoC\_0 - \frac{1}{C\_N} \int\_0^t \eta I \, dt
 \]
 
 Em que $SoC_0$ é o SoC inicial, $C_N$ é a capacidade nominal, $I$ é a corrente e $\eta$ é o fator de eficiência expresso em percentagem. 
@@ -278,7 +278,7 @@ O estado de saúde (SoH, \textit{State of Health}) traduz a condição da bateri
 
 
 \[
-SoH_{cap}(t) = \frac{C_{meas}^{0}}{C_{nom}^{0}}
+SoH\_{cap}(t) = \frac{C\_{meas}^{0}}{C\_{nom}^{0}}
 \]
 
 Onde $C_max(t)$ representa a capacidade máxima estimada no instante \textit{t} e $C_nom$ a capacidade nominal inicial \cite{Shamarova2022}\cite{ Hesse2017}. 
@@ -294,7 +294,7 @@ A degradação das baterias de iões de lítio resulta de dois regimes principai
 
 
 \[
-C_{fade\,tot} \approx C_{fade\,calendar} + C_{fade\,cyclic}
+C\_{fade\,tot} \approx C\_{fade\,calendar} + C\_{fade\,cyclic}
 \]
 
 O envelhecimento ou degradação calendário representa toda a degradação irreversível que avança independentemente dos ciclos e que ocorrem durante os períodos de armazenamento ou de repouso. Ao longo do tempo, ocorrem reações químicas no interior das células da bateria que degradam os materiais ativos nos elétrodos e no eletrólito e ocorre degradação da capacidade. Uma delas é a formação de Interface de Eletrólito Sólido (SEI, \textit{Solid Electrolyte Interphase}) camada que se forma inicial e espontaneamente por decomposição de uma pequena quantidade de eletrólito em contacto com o ânodo e que, não sendo um isolante ideal, cresce lentamente e consome lítio ativo, com perda de capacidade e aumento da resistência \cite{ Hesse2017}\cite{ Yarimca2024}\cite{Asiri2025}. As temperaturas elevadas são determinantes, no estudo \cite{ Hesse2017}, um aumento de 10 K na temperatura do núcleo da bateria corresponde aproximadamente a duplicar o efeito do envelhecimento calendário. As temperaturas demasiado baixas também podem prejudicar a eficiência e desempenho da bateria. O SoC é outro fator principal pois armazenar baterias com elevados níveis de SoC durante períodos prolongados pode acelerar a degradação \cite{ Yarimca2024}\cite{Asiri2025}. 
@@ -422,7 +422,7 @@ Os indicadores mais comuns para são o valor atual líquido (NPV, \textit{Net Pr
 
 
 \[
-NPV = -C_0 + \sum_{n=1}^{N} \frac{C_n}{(1+r)^n}
+NPV = -C\_0 + \sum\_{n=1}^{N} \frac{C\_n}{(1+r)^n}
 \]
 
 Em que $C_0$ é o investimento inicial, $C_n$ representa o fluxo de caixa anual, ou seja, a poupança na fatura energética mais a receita da injeção de energia na rede e $r$ é a taxa de desconto. De forma a comprar tecnologias de armazenamento, utiliza-se o LCOE \cite{Azuatalam2019}. \textcite{Jlch2016} mostra que, para a maioria das tecnologias, a energia descarregada e o custo da eletricidade de carga são os fatores mais influentes no LCOS. 
